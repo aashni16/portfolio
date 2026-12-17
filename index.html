@@ -1,5 +1,9 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aashni (Ash)</title>
+<title>Aashni  | CSE, IGDTUW Delhi</title>
+<meta name="description" content="Aashni (Ash), third-year Computer Science Engineering student at IGDTUW, Delhi. Projects, skills and experience.">
+<meta property="og:title" content="Aashni (Ash) | Portfolio"><meta property="og:description" content="Third-year CSE student at IGDTUW, Delhi. Projects, skills and experience."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>📷</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aashni","alternateName":"Ash","email":"mailto:aashni.work@gmail.com","alumniOf":"Indira Gandhi Delhi Technical University for Women","sameAs":["https://github.com/aashni16","https://www.linkedin.com/in/aashni16"]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Courier+Prime:ital@0;1&family=Reenie+Beanie&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#EEE2CC;--sepia:#A77B5C;--olive:#7B806B;--blue:#9FBAC4;--rose:#B77F75;--char:#35332F;--paper:#F7EEDC;--mustard:#D2A64B;--lilac:#B7A6C8;--teal:#6F9690}
@@ -8,6 +12,8 @@ body{background:var(--cream);color:var(--char);font:17px/1.7 'Courier Prime',mon
 h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1}
 .note{font-family:'Reenie Beanie',cursive;font-size:28px;line-height:1.1;color:var(--sepia)}
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.skip{position:fixed;left:12px;top:-60px;z-index:600;background:var(--char);color:var(--cream);padding:8px 16px;transition:top .2s}.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.17;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .8s steps(5) infinite}
 @keyframes gr{25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,4%)}}
 .leak{position:fixed;inset:0;z-index:89;pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(50% 35% at 0 0,rgba(183,127,117,.6),transparent 70%),radial-gradient(40% 40% at 100% 90%,rgba(167,123,92,.5),transparent 70%);animation:lk 9s ease-in-out infinite alternate}@keyframes lk{to{opacity:.5}}
@@ -30,6 +36,10 @@ h2{font-size:clamp(40px,7vw,92px);margin-bottom:12px}.sub{margin-bottom:46px;max
 .coll{position:relative;min-height:460px}.coll .pr{position:absolute}
 .coll .a{width:68%;right:2%;top:0;--r:4deg}.coll .b{width:46%;left:0;bottom:0;--r:-7deg;z-index:2}
 .sticky{position:absolute;right:0;bottom:-10px;width:170px;padding:16px;background:var(--blue);transform:rotate(5deg);box-shadow:3px 6px 14px rgba(0,0,0,.25);z-index:3}.sticky .note{color:var(--char);font-size:26px}
+/* social icons + availability */
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;border:1.5px solid var(--char);border-radius:99px;padding:2px 14px;background:var(--paper);margin-bottom:14px}.avail i{width:9px;height:9px;border-radius:50%;background:var(--teal);animation:bl 1.6s steps(2) infinite}
+.soc{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.soc a{width:46px;height:46px;display:grid;place-items:center;border:2px solid var(--char);border-radius:50%;background:var(--paper);box-shadow:3px 3px 0 rgba(53,51,47,.25);transition:transform .3s cubic-bezier(.3,1.6,.5,1),background .25s,color .25s}.soc svg{width:22px;height:22px;fill:currentColor}
+.soc a:hover{transform:translateY(-4px) rotate(-8deg) scale(1.1);background:var(--teal);color:#fffaf0}.soc a:nth-of-type(2):hover{background:var(--rose)}.soc a:nth-of-type(3):hover{background:var(--mustard);color:var(--char)}
 /* prints */
 .pr{background:var(--paper);padding:10px 10px 46px;box-shadow:0 10px 24px rgba(53,51,47,.3);transform:rotate(var(--r,-2deg));position:relative;transition:transform .5s cubic-bezier(.2,.9,.2,1);cursor:pointer}
 .pr:hover{transform:rotate(0) translateY(-8px) scale(1.03);z-index:9}
@@ -44,20 +54,22 @@ h2{font-size:clamp(40px,7vw,92px);margin-bottom:12px}.sub{margin-bottom:46px;max
 .rv:not(.in){opacity:0}.rv.in{animation:dp .95s cubic-bezier(.3,1.4,.5,1) backwards}@keyframes dp{from{opacity:0;transform:translateY(-70px) rotate(calc(var(--r,0deg) + 9deg))}}
 /* projects */
 .pf{display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:center;margin-bottom:100px}.pf:nth-child(even){direction:rtl}.pf:nth-child(even)>*{direction:ltr}
-.pf .slot{aspect-ratio:16/10}.pi h3{font-size:clamp(30px,4.4vw,58px);margin:4px 0 12px}.pi p{max-width:50ch;margin-bottom:14px}.pi .project-label{font:24px 'Reenie Beanie';color:var(--sepia);margin:10px 0 2px}.pi .project-problem{font-size:16px;line-height:1.55;margin-bottom:12px}.pi .project-description{font-size:16px;line-height:1.6}
+.pf .slot{aspect-ratio:16/10}.pi h3{font-size:clamp(30px,4.4vw,58px);margin:4px 0 12px}.pi p{max-width:50ch;margin-bottom:14px}.pi .project-label,.more .project-label{font:24px 'Reenie Beanie';color:var(--sepia);margin:10px 0 2px}.pi .project-problem{font-size:16px;line-height:1.55;margin-bottom:12px}.pi .project-description{font-size:16px;line-height:1.6}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.tags span{border:1.5px solid var(--char);border-radius:3px 14px 14px 3px;padding:0 14px 0 20px;font-size:14px;position:relative;transition:transform .25s,background .25s}.tags span:before{content:"";position:absolute;left:6px;top:9px;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--char)}.tags span:hover{background:var(--mustard);transform:rotate(-4deg)}
+.tags span:nth-child(3n+1){background:rgba(111,150,144,.28)}.tags span:nth-child(3n+2){background:rgba(210,166,75,.3)}.tags span:nth-child(3n){background:rgba(183,127,117,.3)}
 .lk a{font:30px 'Reenie Beanie';margin-right:20px;text-decoration:underline wavy var(--rose);text-underline-offset:5px}.lk a:hover{color:var(--rose)}
 .wip{color:var(--rose);animation:bl 1.4s steps(2) infinite}@keyframes bl{50%{opacity:.35}}
-.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px;margin-top:26px}.more .slot{aspect-ratio:4/3}.more p{font-size:15px;margin-top:10px}.more h3{font-size:24px;margin:6px 0}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:34px;margin-top:26px}.more .slot{aspect-ratio:4/3}.more p{font-size:15px;margin-top:0}.more h3{font-size:24px;margin:14px 0 4px}.more .tags{margin:10px 0}
 /* skills */
 .tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{border:2px solid var(--char);border-bottom:0;background:var(--cream);padding:6px 18px;border-radius:12px 12px 0 0;font-size:15px}.tabs button.on{background:var(--teal);border-color:var(--teal);color:#fffaf0}
 #sk{display:flex;flex-wrap:wrap;gap:14px;padding:26px;min-height:150px;background:var(--paper);border:2px solid var(--char);box-shadow:6px 6px 0 rgba(53,51,47,.25)}
 #sk span{font-size:clamp(18px,2.4vw,28px);padding:4px 18px;background:var(--cream);border:1.5px dashed var(--char);animation:pop .5s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:calc(var(--i)*.06s);transform:rotate(var(--r))}@keyframes pop{from{transform:scale(0) rotate(-25deg)}}
+#sk span:nth-child(3n+1){background:rgba(111,150,144,.28)}#sk span:nth-child(3n+2){background:rgba(210,166,75,.3)}#sk span:nth-child(3n){background:rgba(183,127,117,.3)}
 /* film strip */
 .strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px 6vw;margin:0 -6vw;background:var(--char);position:relative}
 .strip:before,.strip:after{content:"";position:absolute;left:0;right:0;height:14px;background:radial-gradient(circle,var(--cream) 0 4px,transparent 5px) 0 0/26px 14px repeat-x}.strip:before{top:12px}.strip:after{bottom:12px}
 .fr{flex:0 0 min(76vw,310px);scroll-snap-align:start;background:var(--paper);padding:12px;transition:transform .35s;position:relative}.fr:hover{transform:translateY(-8px) rotate(-1.5deg)}
-.fr .slot{aspect-ratio:4/3}.fr .note{display:block;margin:8px 0 2px}.fr h3{font-size:22px;margin-bottom:4px}.fr p{font-size:14px;line-height:1.5}.fr i{position:absolute;top:-30px;left:8px;font:13px 'Courier Prime';color:var(--sepia);font-style:normal}
+.fr .slot{aspect-ratio:4/3}.fr .note{display:block;margin:8px 0 2px}.fr h3{font-size:22px;margin-bottom:4px}.fr p{font-size:14px;line-height:1.5}.fr i{position:absolute;top:-30px;left:8px;font:13px 'Courier Prime',monospace;color:var(--sepia);font-style:normal}
 .strip::-webkit-scrollbar{height:8px}.strip::-webkit-scrollbar-thumb{background:var(--mustard)}
 /* about */
 .ab{display:grid;grid-template-columns:1.15fr .85fr;gap:4vw;align-items:center}
@@ -73,29 +85,35 @@ h2{font-size:clamp(40px,7vw,92px);margin-bottom:12px}.sub{margin-bottom:46px;max
 .card label{font:28px 'Reenie Beanie';color:var(--sepia);display:block}.card input,.card textarea{width:100%;background:transparent;border:0;border-bottom:1.5px dashed var(--char);font:inherit;padding:4px 0;margin-bottom:10px;outline:0}.card input:focus,.card textarea:focus{border-color:var(--rose)}
 #st{position:absolute;top:14px;right:16px;width:112px;height:112px;border:4px double var(--rose);border-radius:50%;color:var(--rose);display:grid;place-items:center;text-align:center;font:26px/1 'Reenie Beanie';transform:scale(3) rotate(-15deg);opacity:0;transition:.5s cubic-bezier(.2,1.5,.4,1);pointer-events:none}#st.on{transform:scale(1) rotate(-15deg);opacity:.9}
 .ci a{display:block;width:max-content;max-width:100%;overflow-wrap:anywhere;font-size:clamp(17px,2vw,22px);margin-bottom:16px;text-decoration:underline wavy var(--rose);text-underline-offset:5px}.ci a:hover{color:var(--rose)}
-footer{background:var(--char);color:var(--cream);text-align:center;padding:70px 20px 80px}footer .note{color:var(--cream);font-size:48px}
+footer{background:var(--char);color:var(--cream);text-align:center;padding:70px 20px 60px}footer .note{color:var(--cream);font-size:48px}
+footer .soc{justify-content:center;margin:24px 0 18px}footer .soc a{border-color:var(--cream);background:transparent;color:var(--cream);box-shadow:none}footer .legal{font-size:13px;opacity:.7}
+#top{position:fixed;right:18px;bottom:18px;z-index:75;width:48px;height:48px;border-radius:50%;border:2px solid var(--char);background:var(--paper);font-size:22px;box-shadow:3px 3px 0 rgba(53,51,47,.3);opacity:0;pointer-events:none;transform:translateY(20px);transition:.3s}#top.show{opacity:1;pointer-events:auto;transform:none}#top:hover{background:var(--mustard)}
 @media(max-width:800px){.hero,.pf,.ab,.ct{grid-template-columns:1fr}.hero h1{font-size:clamp(54px,15vw,110px)}.pf:nth-child(even){direction:ltr}nav{gap:14px;justify-content:center;flex-wrap:wrap}.coll{min-height:420px}.about-photos{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}.grain{animation:none}}
 </style></head><body class="live">
+<a class="skip" href="#about">Skip to content</a>
+<svg style="display:none" aria-hidden="true"><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3zM3.5 6.5l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol><symbol id="i-li" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.54h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.55 4.78 5.87V21h-4v-5.1c0-1.22-.02-2.78-1.8-2.78-1.8 0-2.08 1.35-2.08 2.7V21h-4z"/></symbol></svg>
 <div class="grain"></div><div class="leak"></div><div class="vig"></div><div id="flash"></div>
-<nav><a href="#about">about me</a><a href="#work">projects</a><a href="#skills">skills</a><a href="#path">experience</a><a href="#touch">write to me</a></nav>
+<nav aria-label="Main"><a href="#about">about me</a><a href="#path">experience</a><a href="#skills">skills</a><a href="#work">projects</a><a href="#touch">write to me</a></nav>
 
 <section class="hero" id="home"><div>
 <h1 id="nm" aria-label="Aashni"></h1><svg class="sq" viewBox="0 0 430 24"><path d="M4 14C60 2 90 22 150 12S250 4 300 14 390 18 426 8"/></svg>
-<p class="hi note" style="font-size:34px;max-width:26ch">Ash for short. I'm someone who's mildly passionate about everything.</p>
+<span class="avail"><i></i>open to opportunities</span>
+<p class="hi note" style="font-size:34px;max-width:26ch">Ash for short, or as i call myself - mildly passionate about everything.</p>
 <p style="max-width:44ch">Third-year Computer Science Engineering student at IGDTUW, Delhi. Open to opportunities across tech, especially roles where I can build useful products. Manifesting a Bangalore chapter very soon.</p>
-<div class="btns"><a class="btn" href="#work">see what i've made</a><a class="btn o" href="#touch">write to me</a><a class="btn o" href="resume.pdf">resume</a></div>
+<div class="btns"><a class="btn" href="#work">see what i've made</a><a class="btn o" href="#touch">write to me</a><a class="btn o" data-r>resume</a></div>
+<div class="soc"><span class="note">find me:</span><a data-s="em" aria-label="Email Aashni" title="Email"><svg><use href="#i-mail"/></svg></a><a data-s="gh" aria-label="Aashni on GitHub" title="GitHub"><svg><use href="#i-gh"/></svg></a><a data-s="li" aria-label="Aashni on LinkedIn" title="LinkedIn"><svg><use href="#i-li"/></svg></a></div>
 </div>
 <div class="coll"><div class="pr rv a"><div class="slot" data-src="hero" data-hot style="aspect-ratio:3/4"></div><div class="cap">me</div></div><div class="pr rv b"><div class="slot" data-src="hero-2" style="aspect-ratio:1"></div><div class="cap">her</div></div><div class="sticky rv"><p class="note">hi, thanks for finding my little corner.</p></div></div></section>
 
 <section id="about" class="alt"><h2>about me</h2>
 <p class="sub">a little context, beyond the code.</p>
 <div class="ab">
-<div class="ltr">
+<div class="ltr"> 
 <p class="note">hi, i'm Ash.</p>
 <p>I've been curious about how things work for as long as I can remember. As a kid, I was always on the family laptop, clicking through things just to see what would happen. I was just as fascinated by airplanes and, for a while, genuinely thought I'd become a pilot. Somehow, I found my way to computer science instead.</p>
 <p>That curiosity is still what brings me to a project: an idea I can't stop thinking about, a new thing I want to try, or the satisfaction of making something work after it absolutely refused to. I love taking something that existed only in my head and giving it a life of its own.</p>
-<p>And there's plenty outside the screen, too. Music, singing, dancing, debating, sports, college events, taking far too many photos, and usually being the person who makes the plan and gets everyone there. I don't think I could ever be just one thing, and I quite like that.</p>
+<p>And there's plenty outside the screen, too. Music, singing, dancing, debating, sports, college events, taking far too many photos, and usually being the person who makes the plan and gets everyone there. I don't think I could ever be just one thing, and I've started to like that about me.</p>
 <p class="note">still figuring things out, still very curious. Ash</p>
 </div>
 <div class="about-photos">
@@ -105,24 +123,27 @@ footer{background:var(--char);color:var(--cream);text-align:center;padding:70px 
 </div></div>
 </section>
 
-<section id="work" class="alt"><h2>projects</h2><p class="sub">the ones i'm proudest of come first. the rest live on my GitHub.</p><div id="proj"></div>
-<h3 style="font-size:36px;margin:20px 0 4px">and some more</h3><div class="more" id="more"></div><p style="margin-top:34px"><a class="btn" id="gh2" href="#">everything is on my GitHub</a></p></section>
+<section id="path" style="overflow:hidden"><h2>experience &amp; beyond</h2><p class="sub">scroll sideways, it's a film roll.</p><div class="strip" id="strip"></div></section>
 
-<section id="skills"><h2>skills</h2><p class="sub">still learning most of it. that's the fun part.</p><div class="tabs" id="tabs"></div><div id="sk"></div></section>
+<section id="skills" class="alt"><h2>skills</h2><p class="sub">still learning most of it. that's the fun part.</p><div class="tabs" id="tabs" role="tablist"></div><div id="sk"></div></section>
 
-<section id="path" class="alt" style="overflow:hidden"><h2>experience &amp; beyond</h2><p class="sub">scroll sideways, it's a film roll.</p><div class="strip" id="strip"></div></section>
-
-
+<section id="work"><h2>projects</h2><p class="sub">the ones i'm proudest of come first. the rest live on my GitHub.</p><div id="proj"></div>
+<h3 style="font-size:36px;margin:20px 0 4px">and some more</h3><div class="more" id="more"></div><p style="margin-top:34px"><a class="btn" id="gh2" href="#" target="_blank" rel="noopener">everything is on my GitHub</a></p></section>
 
 <section id="touch" class="alt"><h2>write to me</h2><p class="sub">an internship, a project, or just hello. I'll write back.</p>
-<div class="ct"><form class="card" id="fm"><div id="st">sent!<br>Delhi</div><label>your name</label><input name="name" required><label>your email</label><input name="email" type="email" required><label>what's on your mind</label><textarea name="message" rows="5" required></textarea><button class="btn">send it</button><p id="msg" style="margin-top:10px;font-size:15px"></p></form>
-<div class="ci"><p class="note" style="margin-bottom:14px;font-size:32px">or find me here</p><a id="em"></a><a id="li" target="_blank"></a><a id="gh" target="_blank"></a><a id="ph"></a></div></div></section>
+<div class="ct"><form class="card" id="fm"><div id="st">sent!<br>Delhi</div><label for="f1">your name</label><input id="f1" name="name" required autocomplete="name"><label for="f2">your email</label><input id="f2" name="email" type="email" required autocomplete="email"><label for="f3">what's on your mind</label><textarea id="f3" name="message" rows="5" required></textarea><button class="btn">send it</button><p id="msg" style="margin-top:10px;font-size:15px" aria-live="polite"></p></form>
+<div class="ci"><p class="note" style="margin-bottom:14px;font-size:32px">or find me here</p><a id="em"></a><a id="li" target="_blank" rel="noopener"></a><a id="gh" target="_blank" rel="noopener"></a><a id="ph"></a><a id="rs" data-r></a></div></div></section>
 <section id="digicam"><h2>from my digicam</h2><p class="sub">little things i wanted to keep.</p><div class="gal" id="gal"></div></section>
-<footer><p class="note">thank you for stopping by.</p><p class="note">Ash</p></footer>
+<footer><p class="note">thank you for stopping by.</p><p class="note">-Aashni</p>
+<div class="soc"><a data-s="em" aria-label="Email Aashni" title="Email"><svg><use href="#i-mail"/></svg></a><a data-s="gh" aria-label="Aashni on GitHub" title="GitHub"><svg><use href="#i-gh"/></svg></a><a data-s="li" aria-label="Aashni on LinkedIn" title="LinkedIn"><svg><use href="#i-li"/></svg></a></div>
+<p class="legal">&copy; 2026 Aashni &middot; Delhi, India</p></footer>
+<button id="top" aria-label="Back to top">&uarr;</button>
 
 <script>
-const CONFIG={endpoint:"",email:"aashni.work@gmail.com",phone:"+91 XXXXX XXXXX",linkedin:"https://www.linkedin.com/in/YOUR-HANDLE",github:"https://github.com/YOUR-HANDLE"};
+const CONFIG={endpoint:"",email:"aashni.work@gmail.com",phone:"+91 9868265154",linkedin:"https://www.linkedin.com/in/aashni16",github:"https://github.com/aashni16",resume:"https://drive.google.com/file/d/1mbSWjs2LOkQdPAgvh7ifev31cINjv3oJ/view?usp=drive_link"};
+const GM="https://mail.google.com/mail/?view=cm&fs=1&to="+CONFIG.email;
 /* endpoint: paste a Formspree URL to get messages in your inbox; left empty, the form opens your mail app instead */
+/* code: paste each project's exact GitHub repo URL; until then the "code" link opens your GitHub profile */
 const P=[
 {t:"Research Intelligence Platform",wip:1,problem:"Researchers often have to read and compare papers one by one, making it difficult to identify agreements, contradictions, and gaps across a large body of work.",d:"An exploratory research workspace that analyses multiple papers together, surfaces their findings and disagreements, and links each claim back to its supporting evidence. Still building this one.",s:["LLMs","RAG","Python"],img:"p-research",code:"",live:""},
 {t:"DigiGig",problem:"Freelancers can struggle to carry a trusted, verifiable record of their work and credentials from one platform or client to another.",d:"A decentralised identity concept for gig workers. Credentials are represented as soulbound tokens, supporting documents are stored on IPFS, and smart contracts support milestone-based payment release.",s:["React","Solidity","IPFS","Ethereum"],img:"p-digigig",code:"",live:""},
@@ -131,27 +152,32 @@ const P=[
 {t:"EcoDrive",problem:"People often lack a simple, continuous way to understand and keep track of the environmental impact around their commute or daily activity.",d:"An IoT-oriented concept that combines sensor readings and camera input to monitor pollution-related data and present an emissions view.",s:["IoT","Sensors","Camera module","App"],img:"p-ecodrive",code:"",live:""},
 {t:"UniVerse",problem:"College information and coordination are scattered across multiple platforms, making it harder for students to discover events, find teams, and stay updated.",d:"A campus companion concept for IGDTUW, bringing events, groups, chat, announcements, teammate discovery, and society dashboards into one place.",s:["React Native","TypeScript","Node","MongoDB","Socket.io"],img:"p-universe",code:"",live:""}];
 const M=[
-{t:"VioLens: Offensive Language Detector",problem:"Online text can contain offensive language and gender-based violence, and manually reviewing large volumes of content is difficult.",d:"A text-classification project exploring TF-IDF features and a linear SVM, with a Streamlit interface for trying the model.",img:"m-nlp"},
-{t:"Samu Gains",problem:"Generic fitness trackers do not always reflect an individual's routines, goals, or preferred way of tracking progress.",d:"A personal fitness-tracking app built with Flutter, designed around practical workout and progress tracking.",img:"m-gym"},
-{t:"More on GitHub",problem:"Not every experiment becomes a polished standalone product, but small builds are still useful ways to learn.",d:"A growing collection of experiments, hackathon builds, and ideas in progress.",img:"m-gh"}];
-const K={"Core CS":["C++","DSA","DBMS","OS","COA"],"Frontend":["React","Next.js","React Native"],"Backend":["Node.js","FastAPI","MongoDB","Firebase"],"AI and data":["Python","Pandas","scikit-learn","RAG","Streamlit","Plotly"],"Hardware and web3":["ESP32-CAM","Arduino","Sensors","Solidity","IPFS"]};
-const X=[["12A","June 2026","Application Admin Intern","Publicis Re:Sources. Two months.","x-publicis"],["13","right now","Vice President, Tarannum","The music society at IGDTUW.","x-tarranum"],["14","debate","Debating society","Competitions, and first prize in public speaking in Mauritius.","x-debate"],["15","hackathons","HackIndia","Top 10.","x-hack"],["16","college","IGDTUW","B.Tech, Computer Science, third year.","x-college"],["17","school","CRPF Public School","Rohini, Delhi.","x-school"]];
+{t:"VioLens: Offensive Language Detector",problem:"Online text can contain offensive language and gender-based violence, and manually reviewing large volumes of content is difficult.",d:"A text-classification project exploring TF-IDF features and a linear SVM, with a Streamlit interface for trying the model.",s:["Python","TF-IDF","Linear SVM","Streamlit"],img:"m-nlp",code:""},
+{t:"A personalised gym app",problem:"Generic fitness trackers do not always reflect an individual's routines, goals, or preferred way of tracking progress.",d:"A personal fitness-tracking app built with Flutter, designed around practical workout and progress tracking.",s:["Flutter"],img:"m-gym",code:""}];
+const K={"Core CS":["C++","DSA","DBMS","OOPS","OS","COA"],"Frontend":["React","Next.js","React Native"],"Backend":["Node.js","FastAPI","MongoDB","Firebase"],"AI and data":["Python","Pandas","scikit-learn","RAG","Streamlit","Plotly"],"Hardware and web3":["ESP32-CAM","Arduino","Sensors","Solidity","IPFS"],"Beyond tech":["Leadership","Problem solving","Communication","Public speaking","Debating","Teamwork","Time management","Adaptability","Critical thinking","Event organising","Planning and managing"]};
+const X=[["12A","June 2026","Application Admin Intern","Publicis Re:Sources. Two months.","x-publicis"],["13","June 2025","Python ML Intern","Python and machine learning internship.","x-pyml"],["14","right now","Vice President, Tarannum","The music society at IGDTUW.","x-tarannum"],["15","debate","Debating society","Competitions, and first prize in public speaking in Mauritius.","x-debate"],["16","hackathons","HackIndia","Top 10.","x-hack"],["17","college","IGDTUW","B.Tech, Computer Science, third year.","x-college"],["18","school","CRPF Public School","Rohini, Delhi.","x-school"]];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const slot=(s,a,x="")=>`<div class="slot" data-src="${s}" data-alt="${a}" ${x}></div>`;
+const tg=a=>`<div class="tags">${a.map(x=>`<span>${x}</span>`).join("")}</div>`;
+const cd=u=>`<a href="${u||CONFIG.github}" target="_blank" rel="noopener">code</a>`;
 $("#nm").innerHTML=[..."Aashni"].map((c,i)=>`<span style="--i:${i};--k:${(i%2?1:-1)*(6+i*2)}deg">${c}</span>`).join("");
-$("#proj").innerHTML=P.map((p,i)=>`<article class="pf"><div class="pr rv" style="--r:${i%2?3:-3}deg">${slot(p.img,p.t)}<div class="cap">${p.t}</div></div><div class="pi rv"><span class="note ${p.wip?"wip":""}">${p.wip?"still making this one":""}</span><h3>${p.t}</h3><div class="project-label">the problem</div><p class="project-problem">${p.problem}</p><div class="project-label">what I built</div><p class="project-description">${p.d}</p><div class="tags">${p.s.map(x=>`<span>${x}</span>`).join("")}</div><div class="lk">${p.code?`<a href="${p.code}" target="_blank" rel="noopener">code</a>`:""}${p.live?`<a href="${p.live}" target="_blank" rel="noopener">live</a>`:""}</div></div></article>`).join("");
-$("#more").innerHTML=M.map((m,i)=>`<div class="rv"><div class="pr" style="--r:${i-1}deg">${slot(m.img,m.t)}<div class="cap">&nbsp;</div></div><h3>${m.t}</h3><div class="project-label">the problem</div><p>${m.problem}</p><div class="project-label">what I built</div><p>${m.d}</p></div>`).join("");
+$("#proj").innerHTML=P.map((p,i)=>`<article class="pf"><div class="pr rv" style="--r:${i%2?3:-3}deg">${slot(p.img,p.t)}<div class="cap">${p.t}</div></div><div class="pi rv"><span class="note ${p.wip?"wip":""}">${p.wip?"still making this one":""}</span><h3>${p.t}</h3><div class="project-label">the problem</div><p class="project-problem">${p.problem}</p><div class="project-label">what I built</div><p class="project-description">${p.d}</p>${tg(p.s)}<div class="lk">${cd(p.code)}${p.live?`<a href="${p.live}" target="_blank" rel="noopener">live</a>`:""}</div></div></article>`).join("");
+$("#more").innerHTML=M.map((m,i)=>`<div class="rv"><div class="pr" style="--r:${i?1:-1}deg">${slot(m.img,m.t)}<div class="cap">&nbsp;</div></div><h3>${m.t}</h3>${tg(m.s)}<div class="project-label">the problem</div><p>${m.problem}</p><div class="project-label">what I built</div><p>${m.d}</p><div class="lk">${cd(m.code)}</div></div>`).join("");
 $("#strip").innerHTML=X.map(x=>`<div class="fr"><i>${x[0]}</i>${slot(x[4],x[2])}<span class="note">${x[1]}</span><h3>${x[2]}</h3><p>${x[3]}</p></div>`).join("");
 $("#gal").innerHTML=[1,2,3,4,5,6].map(i=>`<div class="pr rv" style="--r:${(i%3-1)*3}deg">${slot("g-"+i,"photo "+i,i==3?"data-hot":"")}<div class="cap">write a line</div></div>`).join("");
-$("#tabs").innerHTML=Object.keys(K).map((k,i)=>`<button data-k="${k}" class="${i?"":"on"}">${k}</button>`).join("");
+$("#tabs").innerHTML=Object.keys(K).map((k,i)=>`<button role="tab" data-k="${k}" class="${i?"":"on"}">${k}</button>`).join("");
 const sk=k=>{$("#sk").innerHTML=K[k].map((s,i)=>`<span style="--i:${i};--r:${(i%3-1)*2}deg">${s}</span>`).join("");$$("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.k==k))};sk("Core CS");$("#tabs").onclick=e=>e.target.dataset.k&&sk(e.target.dataset.k);
-/* contact */
+/* links */
 const set=(i,t,h)=>{const e=$(i);e.textContent=t;e.href=h};
-set("#em",CONFIG.email,"mailto:"+CONFIG.email);set("#li","LinkedIn",CONFIG.linkedin);set("#gh","GitHub",CONFIG.github);set("#ph",CONFIG.phone,"tel:"+CONFIG.phone.replace(/\s/g,""));$("#gh2").href=CONFIG.github;
+set("#em",CONFIG.email,GM);$("#em").target="_blank";$("#em").rel="noopener";set("#li","LinkedIn",CONFIG.linkedin);set("#gh","GitHub",CONFIG.github);set("#ph",CONFIG.phone,"tel:"+CONFIG.phone.replace(/\s/g,""));set("#rs","Resume (PDF)",CONFIG.resume);$("#gh2").href=CONFIG.github;
+const SOC={em:GM,gh:CONFIG.github,li:CONFIG.linkedin};
+$$("[data-s]").forEach(a=>{a.href=SOC[a.dataset.s];a.target="_blank";a.rel="noopener"});
+$$("[data-r]").forEach(a=>{a.href=CONFIG.resume;a.target="_blank";a.rel="noopener"});
+const bt=$("#top");addEventListener("scroll",()=>bt.classList.toggle("show",scrollY>700),{passive:true});bt.onclick=()=>scrollTo({top:0,behavior:"smooth"});
 const flash=()=>{const f=$("#flash");f.classList.remove("on");void f.offsetWidth;f.classList.add("on")};
 $("#fm").onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),m=$("#msg");flash();
  if(CONFIG.endpoint){try{const r=await fetch(CONFIG.endpoint,{method:"POST",body:f,headers:{Accept:"application/json"}});if(!r.ok)throw 0;$("#st").classList.add("on");m.textContent="Your letter is on its way. I'll write back soon.";e.target.reset()}catch{m.textContent="That didn't go through. Please email me at "+CONFIG.email+"."}}
- else{location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("Hello from "+f.get("name"))}&body=${encodeURIComponent(f.get("message")+"\n\n"+f.get("name")+" ("+f.get("email")+")")}`;$("#st").classList.add("on");m.textContent="Your mail app should open with the letter ready."}};
+ else{window.open(GM+"&su="+encodeURIComponent("Hello from "+f.get("name"))+"&body="+encodeURIComponent(f.get("message")+"\n\n"+f.get("name")+" ("+f.get("email")+")"),"_blank");$("#st").classList.add("on");m.textContent="Gmail should open in a new tab with your letter ready."}};
 /* photo slots: framed blank print until the image file exists */
 $$(".slot").forEach(s=>{s.innerHTML=`<span>photo goes here<small>images/${s.dataset.src}.jpg</small></span>`;const i=new Image();i.alt=s.dataset.alt||"";i.onload=()=>{s.innerHTML="";s.appendChild(i);s.classList.add("ok")};i.src=`images/${s.dataset.src}.jpg`});
 $$(".pr").forEach(p=>p.addEventListener("click",flash));
